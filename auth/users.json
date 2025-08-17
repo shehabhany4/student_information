@@ -1,0 +1,30 @@
+[
+    {
+        "first": "shehab",
+        "last": "hany",
+        "email": "shehab@mail.com",
+        "password": "123",
+        "role": "admin"
+    },
+    {
+        "first": "nour",
+        "last": "hany",
+        "email": "nh4267689@gmail.com",
+        "password": "123",
+        "role": "user"
+    },
+    {
+        "first": "gomana",
+        "last": "ahmed",
+        "email": "ga@ga.com",
+        "password": "123",
+        "role": "admin"
+    },
+    {
+        "first": "shehab",
+        "last": "Helmy",
+        "email": "s@k.com",
+        "password": "123",
+        "role": "admin"
+    }
+]

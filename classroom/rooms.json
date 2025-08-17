@@ -1,0 +1,27 @@
+[
+    {
+        "classname": "meeting",
+        "floor": "6",
+        "addedby": "shehab"
+    },
+    {
+        "classname": "lab 101",
+        "floor": "8",
+        "addedby": "mohamed"
+    },
+    {
+        "classname": "library",
+        "floor": "3",
+        "addedby": "sh"
+    },
+    {
+        "classname": "lab 5",
+        "floor": "5",
+        "addedby": "mena"
+    },
+    {
+        "classname": "meeting",
+        "floor": "6",
+        "addedby": "shehab Helmy"
+    }
+]

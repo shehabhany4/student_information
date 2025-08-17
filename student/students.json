@@ -1,0 +1,26 @@
+[
+    {
+        "first": "s",
+        "last": "h",
+        "email": "ss@hh.com",
+        "age": "34",
+        "room_type": "Lab 101",
+        "added_by": "mena"
+    },
+    {
+        "first": "ali",
+        "last": "mohamed",
+        "email": "y@mail.com",
+        "age": "15",
+        "room_type": "Library",
+        "added_by": "shehab"
+    },
+    {
+        "first": "yousef",
+        "last": "ashraf",
+        "email": "y@a.com",
+        "age": 19,
+        "room_type": "Lab 5",
+        "added_by": "shehab"
+    }
+]

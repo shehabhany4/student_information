@@ -1,0 +1,12 @@
+[
+    {
+        "name": "math",
+        "code": "13",
+        "teacher": "amr"
+    },
+    {
+        "name": "Physics",
+        "code": "102",
+        "teacher": "mena"
+    }
+]

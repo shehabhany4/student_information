@@ -19,8 +19,16 @@
         "first": "yousef",
         "last": "ashraf",
         "email": "y@a.com",
-        "age": 19,
-        "room_type": "Lab 5",
+        "age": "19",
+        "room_type": "Meeting Room",
+        "added_by": "shehab"
+    },
+    {
+        "first": "ahmed",
+        "last": "ali",
+        "email": "a@a.com",
+        "age": 20,
+        "room_type": "Library",
         "added_by": "shehab"
     }
 ]

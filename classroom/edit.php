@@ -1,4 +1,6 @@
 <?php
+session_start();
+
 // ملف التخزين
 $jsonFile = __DIR__ . "/rooms.json";
 
@@ -8,9 +10,9 @@ if (!file_exists($jsonFile)) {
 }
 
 // جلب جميع الغرف
-$rooms = json_decode(file_get_contents($jsonFile), true);
+$rooms = json_decode(file_get_contents($jsonFile), true) ?? [];
 
-// التحقق من وجود id صالح
+// التحقق من وجود id صالح (index)
 if (!isset($_GET['id']) || !is_numeric($_GET['id'])) {
     header("Location: show.php");
     exit;
@@ -30,17 +32,17 @@ $message = "";
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $classname = trim($_POST['classname']);
     $floor = trim($_POST['floor']);
-    $addedby = trim($_POST['addedby']);
+    $editedBy = $_SESSION['logged_in_user']['first'] . ' ' . $_SESSION['logged_in_user']['last'];
 
-    if ($classname && $floor && $addedby) {
+    if ($classname && $floor) {
         $rooms[$id] = [
             "classname" => $classname,
             "floor" => $floor,
-            "addedby" => $addedby
+            "addedby" => $editedBy   // 👈 هنا اليوزر اللي عدل
         ];
         file_put_contents($jsonFile, json_encode($rooms, JSON_PRETTY_PRINT));
         $message = "Room updated successfully ✅";
-        $room = $rooms[$id];
+        $room = $rooms[$id]; // تحديث البيانات للعرض
     } else {
         $message = "Please fill all fields!";
     }
@@ -79,7 +81,6 @@ body {
 
 <?php include __DIR__ . '/../navbar.php'; ?>
 
-
 <div class="container-form">
     <h4 class="text-center mb-4">Edit Room</h4>
 
@@ -95,10 +96,6 @@ body {
         <div class="mb-3">
             <label class="form-label">Floor</label>
             <input type="text" name="floor" class="form-control" value="<?= htmlspecialchars($room['floor']) ?>" required>
-        </div>
-        <div class="mb-3">
-            <label class="form-label">Added By</label>
-            <input type="text" name="addedby" class="form-control" value="<?= htmlspecialchars($room['addedby']) ?>" required>
         </div>
         <div class="d-flex gap-2">
             <a href="show.php" class="btn btn-danger flex-fill">Cancel</a>
